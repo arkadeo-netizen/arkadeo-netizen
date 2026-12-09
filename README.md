@@ -1,3 +1,5 @@
+![AeP Labs](banner.png)
+
 # Stephen D. Smith
 
 Founder and Principal Investigator, AeP Labs. Identity is not authorization.
