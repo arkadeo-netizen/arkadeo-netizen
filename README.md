@@ -1,16 +1,15 @@
-## Hi there 👋
+# Stephen D. Smith
 
-<!--
-**arkadeo-netizen/arkadeo-netizen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder and Principal Investigator, AeP Labs. Identity is not authorization.
 
-Here are some ideas to get you started:
+AeP Labs builds the assurance layer for autonomous AI agents: containment, attestation, and underwriting. Sentinel mediates what an agent is allowed to do, verifies the environment it runs in, and produces signed evidence of what happened.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Research standing:
+
+- Member, NIST AI Consortium (CRADA CN-26-0185, executed November 2026)
+- Sponsored Research Agreement with George Mason University's SECSAT Lab (2026 to 2028)
+- Contributor to IETF, IEEE SA, and W3C community work on agent identity, authorization, and verification
+
+Record: [ORCID 0009-0009-2153-1146](https://orcid.org/0009-0009-2153-1146)
+Work: [AeP Labs on GitHub](https://github.com/AeP-Agent-Economic-Protocol)
+Site: [aep-labs.com](https://aep-labs.com)
